@@ -2,8 +2,6 @@
 # example docker compose file for swarm mode
 #########################################################
 
-version: "3.9"
-
 networks:
   traefik-public:
     external: true
